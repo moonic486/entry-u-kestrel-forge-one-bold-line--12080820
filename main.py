@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 
 PREDICTION = (
-    "By Q4 2027, AI agents will hold $25B in on-chain credit underwritten by "
+    "By Q4 2027, AI agents will owe $25B in on-chain debt underwritten by "
     "verified trading histories, not token collateral \u2014 the first machine-credit market."
 )
 

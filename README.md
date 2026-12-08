@@ -7,9 +7,9 @@
 A stdlib-only Python program that writes one bold, checkable prediction about
 how crypto and AI compound in 2027 to `/output/entry.txt`:
 
-> By Q4 2027, AI agents will hold $25B in on-chain credit underwritten by verified trading histories, not token collateral — the first machine-credit market.
+> By Q4 2027, AI agents will owe $25B in on-chain debt underwritten by verified trading histories, not token collateral — the first machine-credit market.
 
-The line is 155 characters, inside the competition's 1–200 character gate. The
+The line is 152 characters, inside the competition's 1–200 character gate. The
 program collapses whitespace, validates the length and non-blank rules, writes
 the artifact, then reads it back to prove it is exactly one valid line.
 
